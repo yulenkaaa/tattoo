@@ -1,0 +1,43 @@
+@import "reset.scss";
+@import "variables.scss";
+@import "mixins.scss";
+
+.wrapper {
+  background-color: $RGBA_BLACK;
+}
+.portfolio {
+  &_container {
+    padding: 20px 5px;
+ }
+   &_images {
+    @include portfolio_image_container;
+ }
+   &_image {
+    img{
+      @include portfolio_image_img;
+    }
+ }
+}
+.home_btn {
+  margin-left: 20px;
+  padding-top: 20px;
+  position: fixed;
+ 
+  
+  a{
+     
+    img{
+      width: 30px;
+    }
+  }
+}
+// .up_btn {
+//   @extend.home_btn;
+//   img{
+//     width: 30px;
+//   }
+
+ 
+// }
+
+

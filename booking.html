@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Записатися</title>
+  <link rel="stylesheet" href="css/booking.css">
+</head>
+<body>
+  <div class="wrapper">
+    <a href="index.html"><img src="icon/back.svg" alt="back"></a>
+    <form class="form_container" id="form_container">
+      
+      <div class="form">
+        <img src="image/form_right.png" alt="right" class="right_flower">
+        <img src="image/form_left.png" alt="left" class="left_flower">
+        
+       
+         <legend>Запис</legend>
+
+         <div class="form_content" id="form_content">
+          <div>
+        <label for="fname">Ім'я</label><br>
+        <input type="text" id="fname" name ="firstname" placeholder="Sofiia" required><br>
+     </div>
+     <div>
+      <label for="lname">Прізвище</label><br>
+      <input type="text" id="lname" name ="lastname" placeholder="Larex" required><br>
+     </div>
+     <div>
+      <label for="tel">Номер телефону</label><br>
+      <input type="tel" id="tel" name="phone" placeholder="+49..." required><br>
+     </div>
+     <div>
+      <label for="email">Електронна пошта</label><br>
+      <input type="email" id="email" name="email" placeholder="sofiia@gmail.com" required><br>
+     </div>
+     <div>
+         <label for="artists">Виберіть майстра:</label><br>
+        <select name="artists" required>
+          <option value="" selected>Оберіть</option>
+          <option value="Алекс Рейвен">Алекс Рейвен</option>
+          <option value="Міра Фокс">Міра Фокс</option>
+          <option value="Даніель Тео">Даніель Тео</option>
+          <option value="Луна Шейд">Луна Шейд</option>
+        </select><br>
+     </div>
+     <div>
+      <label for="date">Виберіть дату:</label><br>
+      <input type="date" name="date"><br>
+     </div>
+     <div>
+      <label for="time">Виберіть час:</label><br>
+      <input type="time" name="time"><br>
+     </div>
+     <div>
+      <label for="msg">Коментар</label><br>
+      <textarea id="msg" name="message"></textarea>
+     </div>
+     <div>
+       <p id="status"></p>
+        <button type="submit">Надіслати</button>
+     </div>
+
+         </div>
+     
+      </div>
+    </form>
+  </div>
+  
+  <script src="form.js"></script>
+</body>
+</html>

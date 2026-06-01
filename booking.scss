@@ -1,0 +1,122 @@
+@import "reset.scss";
+@import "variables.scss";
+@import "mixins.scss";
+
+html,body{
+  height: 100%;
+  font-family: $main_font;
+}
+
+.wrapper {
+  height: 100vh;
+  background-image: url(/image/form_bg.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: top center;
+  background-color: $BLACK;
+  height: 110vh;
+  a{
+    position: fixed;
+    z-index: 10;
+    
+    img{
+      padding: 15px;
+      
+      
+    }
+  }
+}
+.form_container {
+  padding-top: 50px;
+  
+
+}
+.form {
+  position: relative;
+  background-color: rgb(221, 221, 209);
+  border: 5px solid $WHITE;
+  border-radius: 50px;
+  padding: 30px;
+  margin: 0px 20px;
+  width: 400px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+
+
+ 
+  .right_flower, .left_flower{
+    position: absolute;
+    width: 30%;
+    top: -50px;
+    
+  }
+  .right_flower{
+    right: -50px;
+  }
+  .left_flower{ 
+    left: -50px;
+  }
+  
+ 
+
+  &_content{
+   margin: 0 auto;
+  
+   
+    
+    
+    
+    
+
+    div{
+    padding: 3px 0px;
+    width: 300px;
+   
+    
+    
+    label,input, select, textarea{
+    box-sizing: border-box;
+    width: 100%;
+    
+
+   
+  }
+  
+
+  }
+  
+  }
+
+  
+ 
+  
+  legend{
+    text-align: center;
+    text-transform: uppercase;
+    font-weight: 600;
+    font-size: 20px;
+    padding-bottom: 10px;
+    
+  }
+  
+  input, select, button{
+    padding: 5px;
+    margin:3px 0px;
+    
+  }
+  button{
+   @include btn_style;
+   background-color: $BLACK;
+   color: $WHITE;
+   width: 100%;
+   box-sizing: border-box;
+   cursor: pointer;
+
+   &:hover{
+    transition: all 0.3s ease;
+    background-color: $RGBA_WHITE;
+    color: $BLACK;
+   }
+  }
+}

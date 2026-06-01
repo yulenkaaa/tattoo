@@ -1,0 +1,42 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&display=swap");
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+}
+
+.wrapper {
+  background-color: rgba(0, 0, 0, 0.4);
+}
+
+.portfolio_container {
+  padding: 20px 5px;
+}
+.portfolio_images {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+.portfolio_image img {
+  width: 250px;
+  height: 250px;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border: 2px solid #000;
+}
+
+.home_btn {
+  margin-left: 20px;
+  padding-top: 20px;
+  position: fixed;
+}
+.home_btn a img {
+  width: 30px;
+}/*# sourceMappingURL=portfolio.css.map */

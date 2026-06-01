@@ -1,0 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+// @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap');
+
+
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&display=swap');
+
+$main_font: "Montserrat", sans-serif;
+// $logo_font: "Dancing Script", cursive;
+
+$logo_font: "Cinzel", serif;
+
+$RGBA_BLACK: rgba(0, 0, 0, 0.4);
+$RGBA_WHITE: rgba(255, 255, 255, 0.3);
+$WHITE: #fff;
+$BLACK: #000;
+
+$image_border: 2px solid $BLACK;
+$black_shadow:  0 8px 16px rgba(0, 0, 0, 0.7);

@@ -1,0 +1,50 @@
+@mixin block_property{
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0px 15px;
+}
+
+@mixin hover_button_white{
+  padding: 0px 20px;
+  border: 1px solid $WHITE;
+  font-weight: 700;
+}
+@mixin hover_button_black{
+  padding: 0px 20px;
+  border: 1px solid $BLACK;
+  font-weight: 700;
+}
+@mixin btn_style{
+  text-transform: uppercase;
+  font-size: 18px;
+  font-weight: 700;
+  
+
+}
+
+@mixin title_style{
+  text-align: center;
+  font-weight: 600;
+  margin: 40px 0px;
+  font-size: 20px;
+}
+
+
+@mixin flex_center{
+ display: flex;
+ justify-content: center;
+ align-items: center;
+}
+
+@mixin portfolio_image_container{
+   @include flex_center;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+
+@mixin portfolio_image_img{
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border: $image_border;
+}
